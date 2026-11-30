@@ -6,12 +6,11 @@ Shows your MPC's screen on your computer and lets you operate it remotely.
 
 **macOS** – drag *MPC Remote Screen Viewer* onto the Applications folder.
 
-**Linux** – unzip anywhere and run *MPC Remote Screen Viewer* (it needs a desktop with
-X11 and the ALSA sound library, which most distributions already have). Use the zip that
-matches your computer: x86_64 (Intel / AMD) or arm64.
-
 **Windows** – unzip anywhere and run *MPC Remote Screen Viewer.exe*. If SmartScreen warns
 that the app is unrecognised, choose **More info**, then **Run anyway**.
+
+**Linux** – unzip anywhere and run *MPC Remote Screen Viewer* (it needs a desktop with
+X11 and the ALSA sound library, which most distributions already have).
 
 ## Connecting
 
